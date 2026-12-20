@@ -1,0 +1,28 @@
+// VS Code's default keys (Windows and Linux) for Longhand, as far as a
+// terminal can carry them. Longhand's own key for each action stays as well.
+// Use it with :Longhand keymap smartcub/longhand-keymaps/vscode
+//
+// Already the same in Longhand, so not listed: Ctrl+P (find a file), F5,
+// Shift+F5, Ctrl+F5, F9, F10, F11, Shift+F11 (run and debug).
+// Left out, as a terminal never passes them to Neovim: Ctrl+Shift+letter
+// (Explorer, Search, Go to Symbol in File, Command Palette, Build) and
+// Ctrl+` (terminal).
+// Left out, as they are Neovim's own keys rather than actions a scheme can
+// move: F2 (rename: grn), Ctrl+/ (comment: gcc), F8 (next problem: ]d),
+// Ctrl+. (quick fix: gra).
+// Three keys below take the place of Neovim's: Ctrl+F (a page down),
+// Ctrl+B (a page up) and Ctrl+T (back in the tag stack). Delete those lines
+// to keep Neovim's.
+{
+  "format": 1,
+  "name": "VS Code",
+  "keys": {
+    "code.definitions":    ["grd", "<F12>"],               // Go to Definition: F12
+    "code.references":     ["grr", "<S-F12>", "<F24>"],     // Go to References: Shift+F12 (some terminals send F24)
+    "code.implementation": ["gri", "<C-F12>", "<F36>"],     // Go to Implementations: Ctrl+F12 (or F36)
+    "code.symbol":         ["gW", "<C-t>"],                 // Go to Symbol in Workspace: Ctrl+T
+    "code.format":         ["<leader>cf", "<M-F>"],         // Format Document: Shift+Alt+F
+    "search.in_buffer":    ["<leader>/", "<C-f>"],          // Find: Ctrl+F
+    "file.tree":           ["<leader>e", "<C-b>"]           // Toggle the Side Bar (Explorer): Ctrl+B
+  }
+}

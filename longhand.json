@@ -1,0 +1,145 @@
+// Longhand's own keys (1.4.1), every action, as a keymap scheme.
+// A starting point for a scheme of your own: keep the lines you change and
+// delete the rest (an action left out keeps Longhand's key). false: no key.
+// Use one with :Longhand keymap <owner/repo/name | file>.
+{
+  "format": 1,
+  "name": "Longhand",
+  "keys": {
+    "file.find":                 ["<C-p>", "<leader>ff"],   // Find files
+    "file.recent":               "<leader>fr",   // Recent files
+    "file.tree":                 "<leader>e",   // Explorer (neo-tree)
+    "file.oil":                  "-",   // Oil (parent directory)
+
+    "search.grep":               "<leader>sg",   // Live grep
+    "search.word":               "<leader>sw",   // Search the word under the cursor
+    "search.in_buffer":          "<leader>/",   // Fuzzy search this buffer
+    "search.open_files":         "<leader>s/",   // Fuzzy search the open files
+    "search.diagnostics":        "<leader>sd",   // Diagnostics
+    "search.todo":               "<leader>st",   // TODO, FIXME… in the project
+    "search.resume":             "<leader>sr",   // Resume the last search
+    "search.clear":              "<Esc>",   // Clear search highlight
+
+    "buffer.list":               "<leader>bb",   // Buffers
+    "buffer.close_others":       "<leader>bo",   // Close the other buffers
+
+    "window.left":               "<C-h>",   // Window left
+    "window.down":               "<C-j>",   // Window down
+    "window.up":                 "<C-k>",   // Window up
+    "window.right":              "<C-l>",   // Window right
+    "window.left_alt":           "<C-Left>",   // Window left (alternative)
+    "window.right_alt":          "<C-Right>",   // Window right (alternative)
+
+    "terminal.toggle":           "<C-\\>",   // Toggle floating terminal
+    "terminal.normal":           "<Esc>",   // Terminal normal mode
+
+    "code.references":           "grr",   // References
+    "code.definitions":          "grd",   // Definition
+    "code.declaration":          "grD",   // Declaration
+    "code.implementation":       "gri",   // Implementation
+    "code.type":                 "grt",   // Type definition
+    "code.document_symbols":     "gO",   // Symbols of this file
+    "code.symbol":               "gW",   // Find a symbol in the project
+    "code.callers":              "<leader>cc",   // Who calls this
+    "code.callees":              "<leader>cd",   // What this calls
+    "code.parents":              "<leader>cp",   // Parent classes
+    "code.children":             "<leader>cs",   // Child classes (subclasses)
+    "code.includers":            "<leader>ci",   // Files that include this one
+    "code.source_header":        "<leader>ch",   // Switch source/header (clangd)
+    "code.outline":              "<leader>o",   // Outline (symbols)
+    "code.format":               "<leader>cf",   // Format buffer
+    "code.trim":                 "<leader>cw",   // Remove trailing whitespace
+    "code.trim_selection":       "<leader>cw",   // Remove trailing whitespace
+
+    "edit.undo_tree":            "<leader>u",   // Undo tree
+    "edit.doc_comment":          "<leader>ng",   // Neogen: document symbol
+    "edit.file_header":          "<leader>nf",   // File header
+    "edit.paste_after":          "p",   // Paste after
+    "edit.paste_before":         "P",   // Paste before
+    "edit.yank_older":           "[y",   // Paste the older yank instead
+    "edit.yank_newer":           "]y",   // Paste the newer yank instead
+    "edit.yank_history":         "<leader>p",   // Paste from the yank history
+
+    "bookmark.toggle":           "mm",   // Highlight this line, or clear it
+    "bookmark.next":             "m]",   // Next highlighted line
+    "bookmark.prev":             "m[",   // Previous highlighted line
+    "bookmark.list":             "m/",   // List the highlighted lines
+    "bookmark.clear":            "m<Space>",   // Clear the highlighted lines in this buffer
+
+    "list.quickfix":             "<leader>xq",   // Quickfix list (toggle)
+    "list.location":             "<leader>xl",   // Location list (toggle)
+
+    "toggle.format_on_save":     "<leader>tf",   // Toggle format-on-save
+    "toggle.column_guides":      "<leader>tc",   // Toggle column guides (80/100/120)
+    "toggle.indent_guides":      "<leader>ti",   // Toggle indent guides
+    "toggle.cursor_cross":       "<leader>tx",   // Toggle cursor cross (line/column)
+    "toggle.inlay_hints":        "<leader>th",   // Toggle inlay hints
+    "toggle.symbol_highlight":   "<leader>ts",   // Toggle symbol highlight
+    "toggle.context":            "<leader>tt",   // Toggle the context at the top
+
+    "complete.accept":           "<CR>",   // Accept
+    "complete.next":             "<Tab>",   // Next
+    "complete.prev":             "<S-Tab>",   // Previous
+    "complete.down":             "<Down>",   // Next item
+    "complete.up":               "<Up>",   // Previous item
+    "complete.show":             "<C-Space>",   // Show
+    "complete.cancel":           "<C-e>",   // Cancel
+    "complete.doc_up":           "<C-b>",   // Documentation up
+    "complete.doc_down":         "<C-f>",   // Documentation down
+    "complete.signature":        "<C-s>",   // Signature
+
+    "git.next_change":           "]c",   // Next git change
+    "git.prev_change":           "[c",   // Previous git change
+    "git.preview":               "<leader>hp",   // Preview this git change
+    "git.discard_change":        "<leader>hr",   // Discard this git change (u restores it)
+    "git.blame":                 "<leader>hb",   // Who changed this line, in which commit
+    "git.base":                  "<leader>hB",   // Git changes: since last commit / since last push
+    "git.review":                "<leader>gd",   // Review uncommitted changes (toggle)
+    "git.review_branch":         "<leader>gD",   // Review a branch against its base (toggle)
+    "git.history":               "<leader>gl",   // Commit history of the repository (toggle)
+    "git.file_history":          "<leader>gL",   // Commit history of this file (toggle)
+    "git.graph":                 "<leader>gg",   // Commit graph (toggle)
+
+    "run.start":                 ["<C-F5>", "<F29>", "<leader>r"],   // Run (project, else this file)
+    "run.build":                 "<F7>",   // Build (project, else this file)
+    "run.clean":                 false,   // Clean the build
+    "run.rebuild":               false,   // Rebuild (clean, then build)
+    "run.target":                false,   // Pick the program to run
+
+    "debug.continue":            "<F5>",   // Debug: continue / start
+    "debug.stop":                ["<S-F5>", "<F17>", "<leader>dt"],   // Debug: stop
+    "debug.breakpoint":          ["<F9>", "<leader>db"],   // Debug: toggle breakpoint
+    "debug.condition":           "<leader>dB",   // Debug: conditional breakpoint
+    "debug.step_over":           "<F10>",   // Debug: step over
+    "debug.step_into":           "<F11>",   // Debug: step into
+    "debug.step_out":            ["<S-F11>", "<F23>", "<leader>do"],   // Debug: step out
+    "debug.repl":                "<leader>dr",   // Debug: REPL
+    "debug.ui":                  "<leader>du",   // Debug: UI toggle
+
+    "agent.send":                "<leader>as",   // Send this file to the agent
+    "agent.send_selection":      "<leader>as",   // Send the selection to the agent
+    "agent.choose":              "<leader>at",   // Choose the agent (inside tmux: its pane)
+    "agent.terminal":            "<leader>aa",   // Agent terminal (toggle)
+    "agent.esc":                 "<Esc>",   // Esc to the agent
+    "agent.leave":               "<C-q>",   // Leave Terminal mode
+
+    "session.restore":           "<leader>qs",   // Restore session (this directory)
+    "session.last":              "<leader>ql",   // Restore last session
+
+    "config.edit":               "<leader>le",   // Edit init.lua
+    "config.help":               "<leader>lh",   // Help
+    "config.keymaps":            "<leader>lk",   // Keys
+    "config.commands":           "<leader>lc",   // Commands
+    "config.pickers":            "<leader>ls",   // Choose a search
+
+    "start.files":               "f",   // Find file
+    "start.recent":              "r",   // Recent files
+    "start.grep":                "g",   // Grep text
+    "start.session":             "s",   // Restore session
+    "start.explorer":            "e",   // File explorer
+    "start.config":              "c",   // Edit config
+    "start.doctor":              "d",   // Doctor
+    "start.plugins":             "u",   // Plugins
+    "start.quit":                "q"   // Quit
+  }
+}
