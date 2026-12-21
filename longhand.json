@@ -1,4 +1,4 @@
-// Longhand's own keys (1.4.1), every action, as a keymap scheme.
+// Longhand's own keys (2.0.0), every action, as a keymap scheme.
 // A starting point for a scheme of your own: keep the lines you change and
 // delete the rest (an action left out keeps Longhand's key). false: no key.
 // Use one with :Longhand keymap <owner/repo/name | file>.
